@@ -1,0 +1,8 @@
+.env
+node_modules
+dist
+.vscode
+.DS_Store
+coverage
+logs
+rent-management-35601-firebase-adminsdk-fbsvc-3d08a589e2.json
